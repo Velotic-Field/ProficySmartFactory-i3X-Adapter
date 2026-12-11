@@ -1,25 +1,5 @@
 # ProficySmartFactory-i3X-Adapter
 
-# Disclaimer
-
-By downloading this software, the user acknowledges that it is unsupported, not reviewed for security purposes, and that the user assumes all risk for running it.
-
-Users accept all risk whatsoever regarding the security of the code they download.
-
-This software is not an official Velotic product and is not officially supported by Velotic.
-
-Velotic will not accept technical support cases logged related to this software.
-
-Velotic is not responsible for any maintenance for this software.
-
-This software has not been released for general distribution or sale.
-
-This software may not be compatible with any existing or future commercial release versions of Velotic products.
-
-Velotic is under no obligation to and may never commercially release this software or other software containing functionality contained in this software.
-
-The author shared the code that worked at a specific moment in time using specific versions of Proficy Smart Factory products at that time, without the intention to make the code compliant with past, current or future versions of those products.
-
 # Overview
 
 This adapter exposes **Proficy Smart Factory (Plant Apps)** equipment hierarchy, current variable values, and OEE metrics through the [CESMII i3X](https://github.com/CESMII/i3X) REST API standard — enabling any i3X-compliant client to query Plant Apps data without platform-specific integration code.
@@ -42,8 +22,8 @@ Evgeniy Kim — Velotic
 # Related
 
 - [CESMII i3X specification and reference server](https://github.com/CESMII/i3X)
-- [TWX-I3X-Adapter](https://github.com/thingworx-field-work/TWX-I3X-Adapter) — ThingWorx adapter (PTC)
-- [SMProfileImport](https://github.com/thingworx-field-work/SMProfileImport) — SM Profile import tooling (PTC)
+- [TWX-I3X-Adapter](https://github.com/thingworx-field-work/TWX-I3X-Adapter) — ThingWorx adapter (Velotic)
+- [SMProfileImport](https://github.com/thingworx-field-work/SMProfileImport) — SM Profile import tooling (Velotic)
 
 # License
 
@@ -52,3 +32,11 @@ MIT License — see [LICENSE](LICENSE).
 I acknowledge that I am not entitled to support assistance with respect to the software, and Velotic will have no obligation to maintain the software or provide bug fixes or security patches or new releases.
 
 The software is provided "As Is" and with no warranty, indemnities or guarantees whatsoever, and Velotic will have no liability whatsoever with respect to the software, including with respect to any intellectual property infringement claims or security incidents or data loss.
+
+<!-- VELOTIC-LEGAL-START (INTERIM) -->
+### Disclaimer
+This sample code is not a Velotic product, is not supported by Velotic, and has not been reviewed for security. Velotic will not accept support cases for it and has no obligation to maintain, update or fix it. It was written for specific product versions at a specific point in time and may not work with other versions. You assume all risk of using it, including security risk.
+
+### License
+Licensed under the MIT License (see LICENSE). Copyright © 2026 InnovatePro Management USA LLC d/b/a Velotic.
+<!-- VELOTIC-LEGAL-END -->
